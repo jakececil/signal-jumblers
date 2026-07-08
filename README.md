@@ -1,59 +1,56 @@
-# Signal Jumbler — static no-build PWA
+# Signal Jumbler V2 — static no-build PWA
 
-This version is intentionally boring in the best possible way: no npm, no Vite build step, no terminal required.
+A mobile-first local-only prompt mutation engine for highly varied AI-music style blocks.
 
-It is a plain static PWA made from:
+This version is intentionally plain static web tech. No npm, no Vite build step, no Bash required.
 
-- `index.html`
-- `styles.css`
-- `app.js`
-- `src/generator.js`
-- `src/data/banks.js`
-- `manifest.webmanifest`
-- `sw.js`
-- `icons/`
+## Files
 
-## Fast GitHub Pages deploy from the web
+- `index.html` — app shell
+- `styles.css` — mobile-first UI
+- `app.js` — UI, localStorage, bank editor, copy buttons
+- `src/generator.js` — seedable generator logic
+- `src/data/banks.js` — default editable word banks
+- `manifest.webmanifest` — installable PWA metadata
+- `sw.js` — offline cache/service worker
+- `icons/` — PWA icons
 
-1. Create a new GitHub repository.
-2. Upload every file and folder from this project into the repository root.
-3. Commit the files.
-4. Open the repository `Settings` tab.
-5. Go to `Pages`.
-6. Under `Build and deployment`, choose `Deploy from a branch`.
-7. Choose branch `main` and folder `/root`.
-8. Save.
-9. After GitHub publishes it, open the Pages URL on your phone.
-10. Use the browser share menu and choose `Add to Home Screen` / `Install App`.
+## GitHub Pages setup
 
-## Editing the word banks
+Upload the contents of this folder to your repo root so `index.html` sits at the top level.
 
-Open:
+Then in GitHub:
 
-```text
-src/data/banks.js
-```
+1. Settings → Pages
+2. Source: Deploy from a branch
+3. Branch: `main`
+4. Folder: `/root`
+5. Open the Pages URL on your phone
+6. Use Add to Home Screen / Install App
 
-Each entry looks like this:
+## V2 notes
+
+- Style block is capped at 1000 characters.
+- Lyric grammar/social-function cues no longer enter the style block.
+- Lyric behavior is only used inside the separate Lyric Request.
+- Bank Editor lets you add comma-separated terms on mobile.
+- Custom bank terms, hidden defaults, and boosted terms save to `localStorage`.
+- Tap a bank tag to cycle: normal → boosted ×3 → muted → normal.
+- Tap `×` to remove custom tags or hide default tags.
+- Use Backup / import custom bank state to copy your local bank JSON before changing phones/browsers.
+
+## Updating the installed PWA
+
+If your phone clings to an old cached version after you push updates, change this line in `sw.js`:
 
 ```js
-{
-  text: "microtonal footwork lullaby",
-  tags: ["club", "skitter", "tender", "weird"]
-}
+const CACHE_NAME = 'signal-jumbler-static-v2';
 ```
 
-- `text` is what appears in the generated style block.
-- `tags` help the generator loosely choose compatible material.
+to:
 
-You can add, remove, rename, or retag entries. Keep commas valid.
+```js
+const CACHE_NAME = 'signal-jumbler-static-v3';
+```
 
-## Important PWA notes
-
-- The service worker only works from `https://` or `localhost`, not from a raw file opened directly from your computer.
-- GitHub Pages uses HTTPS, so the install/offline behavior should work once published.
-- If you edit files and the phone keeps showing an old cached version, change `CACHE_NAME` in `sw.js` from `signal-jumbler-static-v1` to something like `signal-jumbler-static-v2`.
-
-## Local preview without terminal
-
-You can double-click `index.html` to see the basic page, but service-worker/offline install behavior will not fully work from a `file://` URL. Publish to GitHub Pages for the real test.
+Then commit/push and reload the installed app.

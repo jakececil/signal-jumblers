@@ -1,7 +1,1495 @@
 // Editable word banks for Signal Jumbler. Add, remove, or retag entries freely.
-// Tags are used for loose compatibility weighting; text is what appears in the final style block.
+// Tags are used for loose compatibility weighting; text is what appears in generated prompts.
 export const banks = {
   "genreSubstrate": [
+    {
+      "text": "future funk",
+      "tags": [
+        "retro",
+        "funk",
+        "bright",
+        "dance",
+        "sample",
+        "favorite"
+      ]
+    },
+    {
+      "text": "French house filter-disco",
+      "tags": [
+        "house",
+        "club",
+        "disco",
+        "filtered",
+        "groove",
+        "retro"
+      ]
+    },
+    {
+      "text": "electro",
+      "tags": [
+        "electro",
+        "machine",
+        "club",
+        "breakbeat",
+        "synthetic"
+      ]
+    },
+    {
+      "text": "raw warehouse house",
+      "tags": [
+        "house",
+        "club",
+        "4x4",
+        "groove",
+        "minimal"
+      ]
+    },
+    {
+      "text": "rally house",
+      "tags": [
+        "house",
+        "club",
+        "chant",
+        "bright",
+        "crowd"
+      ]
+    },
+    {
+      "text": "Russian hard house",
+      "tags": [
+        "house",
+        "hard",
+        "club",
+        "stomp",
+        "fast",
+        "weird"
+      ]
+    },
+    {
+      "text": "alternative radio mutation",
+      "tags": [
+        "band",
+        "alt",
+        "song",
+        "rough",
+        "melodic"
+      ]
+    },
+    {
+      "text": "hyperpop",
+      "tags": [
+        "pop",
+        "digital",
+        "maximal",
+        "glitch",
+        "bright",
+        "fast"
+      ]
+    },
+    {
+      "text": "cyberpunk club score",
+      "tags": [
+        "cyber",
+        "synth",
+        "dark",
+        "club",
+        "machine"
+      ]
+    },
+    {
+      "text": "hypnotic techno",
+      "tags": [
+        "techno",
+        "club",
+        "motorik",
+        "minimal",
+        "machine"
+      ]
+    },
+    {
+      "text": "jungle break pressure",
+      "tags": [
+        "jungle",
+        "breakbeat",
+        "fast",
+        "bass",
+        "club",
+        "ragged"
+      ]
+    },
+    {
+      "text": "drum and bass neon runner",
+      "tags": [
+        "dnb",
+        "breakbeat",
+        "fast",
+        "bass",
+        "synthetic",
+        "club"
+      ]
+    },
+    {
+      "text": "grindcore blast-pop fragment",
+      "tags": [
+        "extreme",
+        "fast",
+        "noise",
+        "rupture",
+        "band"
+      ]
+    },
+    {
+      "text": "biopunk wetware rave",
+      "tags": [
+        "bio",
+        "club",
+        "weird",
+        "wet",
+        "synthetic"
+      ]
+    },
+    {
+      "text": "gnomecore toy-folk rave",
+      "tags": [
+        "folk",
+        "toy",
+        "weird",
+        "bright",
+        "miniature"
+      ]
+    },
+    {
+      "text": "synthwave night-drive miniature",
+      "tags": [
+        "retro",
+        "synth",
+        "dark",
+        "cinematic",
+        "steady"
+      ]
+    },
+    {
+      "text": "darkwave cathedral machine-pop",
+      "tags": [
+        "dark",
+        "synth",
+        "goth",
+        "melancholy",
+        "pop"
+      ]
+    },
+    {
+      "text": "nightcore sugar-rush edit",
+      "tags": [
+        "fast",
+        "pop",
+        "pitched",
+        "bright",
+        "internet"
+      ]
+    },
+    {
+      "text": "phonk drift tape",
+      "tags": [
+        "bass",
+        "lofi",
+        "rap",
+        "sample",
+        "dark",
+        "car"
+      ]
+    },
+    {
+      "text": "dreamcore nursery transmission",
+      "tags": [
+        "dream",
+        "ambient",
+        "toy",
+        "internet",
+        "uncanny"
+      ]
+    },
+    {
+      "text": "weirdcore browser-window pop",
+      "tags": [
+        "internet",
+        "uncanny",
+        "glitch",
+        "pop",
+        "weird"
+      ]
+    },
+    {
+      "text": "beatstep arcade wobble",
+      "tags": [
+        "bass",
+        "step",
+        "digital",
+        "club",
+        "playful"
+      ]
+    },
+    {
+      "text": "tech house pressure loop",
+      "tags": [
+        "house",
+        "techno",
+        "club",
+        "minimal",
+        "groove"
+      ]
+    },
+    {
+      "text": "glitchwave chrome nostalgia",
+      "tags": [
+        "glitch",
+        "retro",
+        "synth",
+        "digital",
+        "melancholy"
+      ]
+    },
+    {
+      "text": "lo-fi hiphop tape desk",
+      "tags": [
+        "lofi",
+        "hiphop",
+        "dusty",
+        "sample",
+        "chill"
+      ]
+    },
+    {
+      "text": "chillwave sunbleached cassette-pop",
+      "tags": [
+        "retro",
+        "synth",
+        "chill",
+        "hazy",
+        "pop"
+      ]
+    },
+    {
+      "text": "solarpunk garden-synth commute",
+      "tags": [
+        "bright",
+        "organic",
+        "synth",
+        "optimistic",
+        "soft"
+      ]
+    },
+    {
+      "text": "acid jazz lounge-breaks",
+      "tags": [
+        "jazz",
+        "funk",
+        "breakbeat",
+        "smooth",
+        "groove"
+      ]
+    },
+    {
+      "text": "Frutiger Aero gloss-pop",
+      "tags": [
+        "aero",
+        "bright",
+        "digital",
+        "clean",
+        "water",
+        "retro"
+      ]
+    },
+    {
+      "text": "shoegaze wall-of-mist",
+      "tags": [
+        "guitar",
+        "hazy",
+        "noise",
+        "melodic",
+        "band"
+      ]
+    },
+    {
+      "text": "mallsoft atrium muzak",
+      "tags": [
+        "vapor",
+        "retro",
+        "ambient",
+        "commercial",
+        "hazy"
+      ]
+    },
+    {
+      "text": "slushwave slow-motion retail dream",
+      "tags": [
+        "vapor",
+        "slow",
+        "hazy",
+        "sample",
+        "retro"
+      ]
+    },
+    {
+      "text": "signalwave emergency-broadcast pop",
+      "tags": [
+        "vapor",
+        "transmission",
+        "lofi",
+        "glitch",
+        "nostalgic"
+      ]
+    },
+    {
+      "text": "plunderphonics cut-up revue",
+      "tags": [
+        "sample",
+        "collage",
+        "weird",
+        "retro",
+        "rupture"
+      ]
+    },
+    {
+      "text": "hypnagogic pop memory smear",
+      "tags": [
+        "pop",
+        "dream",
+        "retro",
+        "hazy",
+        "uncanny"
+      ]
+    },
+    {
+      "text": "outsider house bedroom pump",
+      "tags": [
+        "house",
+        "lofi",
+        "club",
+        "naive",
+        "groove"
+      ]
+    },
+    {
+      "text": "illbient alleyway dub-hop",
+      "tags": [
+        "dub",
+        "hiphop",
+        "ambient",
+        "dark",
+        "city"
+      ]
+    },
+    {
+      "text": "lowercase glitch chamber",
+      "tags": [
+        "quiet",
+        "glitch",
+        "minimal",
+        "texture",
+        "intimate"
+      ]
+    },
+    {
+      "text": "fourth world synth exotica",
+      "tags": [
+        "organic",
+        "synth",
+        "global",
+        "ambient",
+        "percussion"
+      ]
+    },
+    {
+      "text": "hauntological public-TV pop",
+      "tags": [
+        "retro",
+        "ghost",
+        "broadcast",
+        "hazy",
+        "melancholy"
+      ]
+    },
+    {
+      "text": "toytronica sticker-machine dance",
+      "tags": [
+        "toy",
+        "digital",
+        "playful",
+        "glitch",
+        "bright"
+      ]
+    },
+    {
+      "text": "bitpop handheld-console anthem",
+      "tags": [
+        "chip",
+        "digital",
+        "pop",
+        "bright",
+        "retro"
+      ]
+    },
+    {
+      "text": "chiptune power-pop",
+      "tags": [
+        "chip",
+        "melodic",
+        "bright",
+        "game",
+        "pop"
+      ]
+    },
+    {
+      "text": "UK garage glass-step",
+      "tags": [
+        "garage",
+        "club",
+        "shuffle",
+        "bass",
+        "bright"
+      ]
+    },
+    {
+      "text": "2-step champagne skip",
+      "tags": [
+        "garage",
+        "shuffle",
+        "club",
+        "smooth",
+        "bass"
+      ]
+    },
+    {
+      "text": "speed garage bassline flex",
+      "tags": [
+        "garage",
+        "bass",
+        "club",
+        "swing",
+        "hard"
+      ]
+    },
+    {
+      "text": "Jersey club squeak-bounce",
+      "tags": [
+        "club",
+        "bounce",
+        "fast",
+        "sample",
+        "percussion"
+      ]
+    },
+    {
+      "text": "Baltimore club chant-cut",
+      "tags": [
+        "club",
+        "breakbeat",
+        "chant",
+        "raw",
+        "fast"
+      ]
+    },
+    {
+      "text": "footwork prayer-loop",
+      "tags": [
+        "footwork",
+        "fast",
+        "skitter",
+        "sacred",
+        "club"
+      ]
+    },
+    {
+      "text": "juke battle lullaby",
+      "tags": [
+        "footwork",
+        "fast",
+        "bass",
+        "weird",
+        "club"
+      ]
+    },
+    {
+      "text": "breakcore confetti violence",
+      "tags": [
+        "breakbeat",
+        "fast",
+        "glitch",
+        "extreme",
+        "rupture"
+      ]
+    },
+    {
+      "text": "happy hardcore candy engine",
+      "tags": [
+        "hard",
+        "fast",
+        "bright",
+        "rave",
+        "pop"
+      ]
+    },
+    {
+      "text": "gabber toy siren",
+      "tags": [
+        "hard",
+        "fast",
+        "rave",
+        "stomp",
+        "weird"
+      ]
+    },
+    {
+      "text": "donk fairground compressor",
+      "tags": [
+        "hard",
+        "club",
+        "stomp",
+        "bright",
+        "weird"
+      ]
+    },
+    {
+      "text": "makina arcade sprint",
+      "tags": [
+        "fast",
+        "rave",
+        "bright",
+        "machine",
+        "club"
+      ]
+    },
+    {
+      "text": "eurobeat overdrive romance",
+      "tags": [
+        "fast",
+        "disco",
+        "retro",
+        "pop",
+        "drive"
+      ]
+    },
+    {
+      "text": "Italo disco android ballad",
+      "tags": [
+        "disco",
+        "retro",
+        "synth",
+        "romantic",
+        "machine"
+      ]
+    },
+    {
+      "text": "Hi-NRG mirrorball command",
+      "tags": [
+        "disco",
+        "fast",
+        "club",
+        "bright",
+        "retro"
+      ]
+    },
+    {
+      "text": "new beat asphalt crawl",
+      "tags": [
+        "dark",
+        "slow",
+        "club",
+        "industrial",
+        "retro"
+      ]
+    },
+    {
+      "text": "EBM body-machine chant",
+      "tags": [
+        "industrial",
+        "club",
+        "stomp",
+        "dark",
+        "chant"
+      ]
+    },
+    {
+      "text": "industrial disco rivet-funk",
+      "tags": [
+        "industrial",
+        "disco",
+        "machine",
+        "groove",
+        "dark"
+      ]
+    },
+    {
+      "text": "electroclash fashion-zap",
+      "tags": [
+        "electro",
+        "pop",
+        "club",
+        "retro",
+        "synthetic"
+      ]
+    },
+    {
+      "text": "minimal wave cassette robotics",
+      "tags": [
+        "minimal",
+        "synth",
+        "retro",
+        "cold",
+        "machine"
+      ]
+    },
+    {
+      "text": "coldwave fluorescent basement-pop",
+      "tags": [
+        "cold",
+        "synth",
+        "dark",
+        "minimal",
+        "band"
+      ]
+    },
+    {
+      "text": "ethereal wave fog-vocal drift",
+      "tags": [
+        "goth",
+        "dream",
+        "vocal",
+        "hazy",
+        "dark"
+      ]
+    },
+    {
+      "text": "witch house chopped cathedral",
+      "tags": [
+        "dark",
+        "trap",
+        "glitch",
+        "vocal",
+        "slow"
+      ]
+    },
+    {
+      "text": "dungeon synth vending-machine quest",
+      "tags": [
+        "fantasy",
+        "synth",
+        "lofi",
+        "medieval",
+        "weird"
+      ]
+    },
+    {
+      "text": "Berlin school sequencer dream",
+      "tags": [
+        "synth",
+        "ambient",
+        "arpeggio",
+        "retro",
+        "cosmic"
+      ]
+    },
+    {
+      "text": "kosmische motorik drift",
+      "tags": [
+        "motorik",
+        "synth",
+        "psych",
+        "steady",
+        "retro"
+      ]
+    },
+    {
+      "text": "krautrock pulse ritual",
+      "tags": [
+        "motorik",
+        "band",
+        "psych",
+        "steady",
+        "minimal"
+      ]
+    },
+    {
+      "text": "library music chase cue",
+      "tags": [
+        "cinematic",
+        "retro",
+        "funk",
+        "orchestral",
+        "sample"
+      ]
+    },
+    {
+      "text": "exotica percussion postcard",
+      "tags": [
+        "tropical",
+        "percussion",
+        "retro",
+        "lounge",
+        "weird"
+      ]
+    },
+    {
+      "text": "sophisti-pop chrome lounge",
+      "tags": [
+        "pop",
+        "smooth",
+        "jazz",
+        "retro",
+        "polished"
+      ]
+    },
+    {
+      "text": "city pop rain-window drive",
+      "tags": [
+        "retro",
+        "jazz",
+        "pop",
+        "smooth",
+        "night"
+      ]
+    },
+    {
+      "text": "Shibuya-kei boutique collage",
+      "tags": [
+        "pop",
+        "sample",
+        "retro",
+        "bright",
+        "collage"
+      ]
+    },
+    {
+      "text": "kayōkyoku synth ballad",
+      "tags": [
+        "retro",
+        "japanese",
+        "pop",
+        "melodic",
+        "romantic"
+      ]
+    },
+    {
+      "text": "acid house smiley malfunction",
+      "tags": [
+        "acid",
+        "house",
+        "club",
+        "squelch",
+        "retro"
+      ]
+    },
+    {
+      "text": "acid techno sewer laser",
+      "tags": [
+        "acid",
+        "techno",
+        "hard",
+        "club",
+        "machine"
+      ]
+    },
+    {
+      "text": "Detroit techno glass motor",
+      "tags": [
+        "techno",
+        "machine",
+        "soulful",
+        "club",
+        "minimal"
+      ]
+    },
+    {
+      "text": "dub techno fog chamber",
+      "tags": [
+        "dub",
+        "techno",
+        "ambient",
+        "deep",
+        "minimal"
+      ]
+    },
+    {
+      "text": "Miami bass cartoon hydraulics",
+      "tags": [
+        "bass",
+        "electro",
+        "club",
+        "bright",
+        "bounce"
+      ]
+    },
+    {
+      "text": "freestyle roller-rink heartbreak",
+      "tags": [
+        "electro",
+        "pop",
+        "retro",
+        "romantic",
+        "dance"
+      ]
+    },
+    {
+      "text": "ghettotech machine tease",
+      "tags": [
+        "electro",
+        "techno",
+        "club",
+        "raw",
+        "fast"
+      ]
+    },
+    {
+      "text": "gqom basement swing",
+      "tags": [
+        "club",
+        "percussion",
+        "dark",
+        "minimal",
+        "bass"
+      ]
+    },
+    {
+      "text": "amapiano log-drum mirage",
+      "tags": [
+        "club",
+        "piano",
+        "bass",
+        "groove",
+        "warm"
+      ]
+    },
+    {
+      "text": "kuduro pressure carnival",
+      "tags": [
+        "club",
+        "percussion",
+        "fast",
+        "bright",
+        "tropical"
+      ]
+    },
+    {
+      "text": "batida glass percussion",
+      "tags": [
+        "club",
+        "percussion",
+        "electronic",
+        "bright",
+        "syncopated"
+      ]
+    },
+    {
+      "text": "baile funk goblin siren",
+      "tags": [
+        "club",
+        "bass",
+        "chant",
+        "raw",
+        "weird"
+      ]
+    },
+    {
+      "text": "neoperreo chrome dembow",
+      "tags": [
+        "club",
+        "reggaeton",
+        "digital",
+        "dark",
+        "pop"
+      ]
+    },
+    {
+      "text": "dembow plastic engine",
+      "tags": [
+        "club",
+        "reggaeton",
+        "percussion",
+        "bounce",
+        "minimal"
+      ]
+    },
+    {
+      "text": "digital cumbia modem accordion",
+      "tags": [
+        "cumbia",
+        "digital",
+        "folk",
+        "bounce",
+        "weird"
+      ]
+    },
+    {
+      "text": "cumbia villera synth scrape",
+      "tags": [
+        "cumbia",
+        "folk",
+        "raw",
+        "synth",
+        "groove"
+      ]
+    },
+    {
+      "text": "Tropicália sample garden",
+      "tags": [
+        "tropical",
+        "psych",
+        "song",
+        "collage",
+        "bright"
+      ]
+    },
+    {
+      "text": "MPB cloud-funk",
+      "tags": [
+        "brazilian",
+        "jazz",
+        "song",
+        "smooth",
+        "warm"
+      ]
+    },
+    {
+      "text": "bossa nova glitch kiosk",
+      "tags": [
+        "brazilian",
+        "jazz",
+        "glitch",
+        "soft",
+        "weird"
+      ]
+    },
+    {
+      "text": "samba de roda drum-machine",
+      "tags": [
+        "brazilian",
+        "percussion",
+        "dance",
+        "organic",
+        "groove"
+      ]
+    },
+    {
+      "text": "Afrobeat circuit brass",
+      "tags": [
+        "afrobeat",
+        "funk",
+        "brass",
+        "groove",
+        "warm"
+      ]
+    },
+    {
+      "text": "highlife synth-braid",
+      "tags": [
+        "african",
+        "guitar",
+        "bright",
+        "groove",
+        "melodic"
+      ]
+    },
+    {
+      "text": "soukous speed-guitar prism",
+      "tags": [
+        "guitar",
+        "fast",
+        "bright",
+        "groove",
+        "african"
+      ]
+    },
+    {
+      "text": "zouk chrome tide",
+      "tags": [
+        "tropical",
+        "smooth",
+        "romantic",
+        "synth",
+        "groove"
+      ]
+    },
+    {
+      "text": "raï cassette club",
+      "tags": [
+        "folk",
+        "arabic",
+        "synth",
+        "dance",
+        "retro"
+      ]
+    },
+    {
+      "text": "gnawa bass trance",
+      "tags": [
+        "trance",
+        "percussion",
+        "sacred",
+        "bass",
+        "organic"
+      ]
+    },
+    {
+      "text": "qawwali breakbeat ascension",
+      "tags": [
+        "sacred",
+        "vocal",
+        "breakbeat",
+        "ecstatic",
+        "fast"
+      ]
+    },
+    {
+      "text": "bhajan synth-pop procession",
+      "tags": [
+        "sacred",
+        "pop",
+        "synth",
+        "chant",
+        "bright"
+      ]
+    },
+    {
+      "text": "Bollywood disco chase",
+      "tags": [
+        "disco",
+        "cinematic",
+        "retro",
+        "bright",
+        "orchestral"
+      ]
+    },
+    {
+      "text": "Bhangra rave brass",
+      "tags": [
+        "club",
+        "percussion",
+        "brass",
+        "bright",
+        "bounce"
+      ]
+    },
+    {
+      "text": "Anatolian psych disco",
+      "tags": [
+        "psych",
+        "disco",
+        "guitar",
+        "retro",
+        "groove"
+      ]
+    },
+    {
+      "text": "Turkish electro-folk sprint",
+      "tags": [
+        "folk",
+        "electro",
+        "fast",
+        "bright",
+        "dance"
+      ]
+    },
+    {
+      "text": "klezmer bassline cartoon",
+      "tags": [
+        "folk",
+        "brass",
+        "bass",
+        "weird",
+        "fast"
+      ]
+    },
+    {
+      "text": "Balkan brass gabber wink",
+      "tags": [
+        "brass",
+        "hard",
+        "fast",
+        "weird",
+        "rave"
+      ]
+    },
+    {
+      "text": "celtic breakbeat sprint",
+      "tags": [
+        "folk",
+        "breakbeat",
+        "fast",
+        "bright",
+        "dance"
+      ]
+    },
+    {
+      "text": "bluegrass glitch shuffle",
+      "tags": [
+        "folk",
+        "string",
+        "glitch",
+        "fast",
+        "weird"
+      ]
+    },
+    {
+      "text": "zydeco synth squeeze",
+      "tags": [
+        "folk",
+        "accordion",
+        "groove",
+        "bright",
+        "dance"
+      ]
+    },
+    {
+      "text": "swamp pop vapor dub",
+      "tags": [
+        "dub",
+        "retro",
+        "song",
+        "hazy",
+        "warm"
+      ]
+    },
+    {
+      "text": "surf rock drum-machine mirage",
+      "tags": [
+        "guitar",
+        "retro",
+        "dance",
+        "bright",
+        "reverb"
+      ]
+    },
+    {
+      "text": "spaghetti western trap-sketch",
+      "tags": [
+        "cinematic",
+        "guitar",
+        "trap",
+        "dry",
+        "weird"
+      ]
+    },
+    {
+      "text": "math rock footwork hinge",
+      "tags": [
+        "guitar",
+        "skitter",
+        "odd",
+        "fast",
+        "band"
+      ]
+    },
+    {
+      "text": "post-rock rave build",
+      "tags": [
+        "band",
+        "cinematic",
+        "club",
+        "crescendo",
+        "wide"
+      ]
+    },
+    {
+      "text": "emo jungle window-glow",
+      "tags": [
+        "breakbeat",
+        "band",
+        "melodic",
+        "sad",
+        "fast"
+      ]
+    },
+    {
+      "text": "skramz synth flare",
+      "tags": [
+        "extreme",
+        "band",
+        "synth",
+        "emotional",
+        "rupture"
+      ]
+    },
+    {
+      "text": "blackgaze vapor squall",
+      "tags": [
+        "guitar",
+        "noise",
+        "hazy",
+        "extreme",
+        "melodic"
+      ]
+    },
+    {
+      "text": "doom metal dub chamber",
+      "tags": [
+        "heavy",
+        "slow",
+        "dub",
+        "dark",
+        "bass"
+      ]
+    },
+    {
+      "text": "sludge techno crawl",
+      "tags": [
+        "heavy",
+        "techno",
+        "slow",
+        "industrial",
+        "dark"
+      ]
+    },
+    {
+      "text": "noise pop candy abrasion",
+      "tags": [
+        "noise",
+        "pop",
+        "bright",
+        "guitar",
+        "melodic"
+      ]
+    },
+    {
+      "text": "no wave arcade funk",
+      "tags": [
+        "funk",
+        "noise",
+        "raw",
+        "weird",
+        "guitar"
+      ]
+    },
+    {
+      "text": "mutant disco slime-grid",
+      "tags": [
+        "disco",
+        "weird",
+        "groove",
+        "club",
+        "funk"
+      ]
+    },
+    {
+      "text": "post-internet prayer pop",
+      "tags": [
+        "internet",
+        "pop",
+        "glitch",
+        "sacred",
+        "weird"
+      ]
+    },
+    {
+      "text": "AI-core prompt debris pop",
+      "tags": [
+        "internet",
+        "glitch",
+        "collage",
+        "digital",
+        "weird"
+      ]
+    },
+    {
+      "text": "liminal rave waiting-room",
+      "tags": [
+        "rave",
+        "ambient",
+        "uncanny",
+        "commercial",
+        "club"
+      ]
+    },
+    {
+      "text": "bathroom-tile techno",
+      "tags": [
+        "techno",
+        "reverb",
+        "minimal",
+        "weird",
+        "club"
+      ]
+    },
+    {
+      "text": "elevator grime miniature",
+      "tags": [
+        "grime",
+        "bass",
+        "minimal",
+        "commercial",
+        "weird"
+      ]
+    },
+    {
+      "text": "gospel footwork compressor",
+      "tags": [
+        "sacred",
+        "footwork",
+        "fast",
+        "vocal",
+        "club"
+      ]
+    },
+    {
+      "text": "barbershop vapor-jungle",
+      "tags": [
+        "vocal",
+        "vapor",
+        "breakbeat",
+        "retro",
+        "weird"
+      ]
+    },
+    {
+      "text": "doo-wop glitchstep valentine",
+      "tags": [
+        "retro",
+        "vocal",
+        "glitch",
+        "step",
+        "romantic"
+      ]
+    },
+    {
+      "text": "motown chip-soul",
+      "tags": [
+        "soul",
+        "chip",
+        "retro",
+        "bright",
+        "groove"
+      ]
+    },
+    {
+      "text": "psychedelic soul tape-loop",
+      "tags": [
+        "soul",
+        "psych",
+        "retro",
+        "warm",
+        "sample"
+      ]
+    },
+    {
+      "text": "new jack swing cybermall",
+      "tags": [
+        "rnb",
+        "swing",
+        "retro",
+        "digital",
+        "bright"
+      ]
+    },
+    {
+      "text": "UK funky rainroom",
+      "tags": [
+        "club",
+        "percussion",
+        "garage",
+        "groove",
+        "warm"
+      ]
+    },
+    {
+      "text": "future garage wet pavement",
+      "tags": [
+        "garage",
+        "bass",
+        "melancholy",
+        "space",
+        "rain"
+      ]
+    },
+    {
+      "text": "wave trap cathedral",
+      "tags": [
+        "trap",
+        "bass",
+        "dark",
+        "vocal",
+        "wide"
+      ]
+    },
+    {
+      "text": "cloud rap arcade snowfall",
+      "tags": [
+        "rap",
+        "dream",
+        "lofi",
+        "digital",
+        "soft"
+      ]
+    },
+    {
+      "text": "glitch-hop vending machine",
+      "tags": [
+        "hiphop",
+        "glitch",
+        "funk",
+        "digital",
+        "weird"
+      ]
+    },
+    {
+      "text": "wonky synth-hop",
+      "tags": [
+        "hiphop",
+        "bass",
+        "odd",
+        "synth",
+        "groove"
+      ]
+    },
+    {
+      "text": "neurofunk insect engine",
+      "tags": [
+        "dnb",
+        "bass",
+        "dark",
+        "machine",
+        "fast"
+      ]
+    },
+    {
+      "text": "liquid funk aquarium rush",
+      "tags": [
+        "dnb",
+        "fast",
+        "smooth",
+        "water",
+        "bright"
+      ]
+    },
+    {
+      "text": "techstep steel corridor",
+      "tags": [
+        "dnb",
+        "dark",
+        "machine",
+        "fast",
+        "bass"
+      ]
+    },
+    {
+      "text": "ragga jungle laser toaster",
+      "tags": [
+        "jungle",
+        "breakbeat",
+        "bass",
+        "chant",
+        "weird"
+      ]
+    },
+    {
+      "text": "drill lullaby music-box",
+      "tags": [
+        "trap",
+        "dark",
+        "toy",
+        "minimal",
+        "weird"
+      ]
+    },
     {
       "text": "microtonal footwork lullaby",
       "tags": [

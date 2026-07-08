@@ -405,3 +405,201 @@ input[type="range"] {
     grid-column: 1 / -1;
   }
 }
+
+textarea {
+  font: inherit;
+  resize: vertical;
+}
+
+.char-count.near-limit {
+  color: var(--hot);
+}
+
+.char-count.over-limit {
+  color: #ff8a8a;
+}
+
+.lyric-only-row {
+  border-color: rgba(177, 118, 255, 0.26);
+  background: rgba(177, 118, 255, 0.08);
+}
+
+.editor-note,
+.bank-help {
+  color: var(--muted);
+  line-height: 1.42;
+}
+
+.editor-note {
+  margin-top: 8px;
+  font-size: 0.92rem;
+}
+
+.bank-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.bank-card,
+.backup-card {
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.bank-card[open],
+.backup-card[open] {
+  background: rgba(255, 255, 255, 0.055);
+}
+
+.bank-card summary,
+.backup-card summary {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3px;
+  padding: 13px 12px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.bank-card summary::-webkit-details-marker,
+.backup-card summary::-webkit-details-marker {
+  display: none;
+}
+
+.bank-card summary span,
+.backup-card summary span {
+  font-weight: 920;
+  letter-spacing: -0.02em;
+}
+
+.bank-card summary small,
+.backup-card summary small {
+  color: var(--faint);
+  font-size: 0.78rem;
+}
+
+.bank-tools,
+.backup-card > textarea,
+.backup-card > button,
+.backup-actions {
+  margin: 0 10px 10px;
+}
+
+.bank-tools textarea,
+#importBankTextarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: rgba(0, 0, 0, 0.25);
+  color: #fff;
+  padding: 11px 12px;
+  outline: none;
+}
+
+.bank-tools textarea:focus,
+#importBankTextarea:focus,
+.seed-panel input:focus {
+  border-color: rgba(42, 246, 255, 0.55);
+  box-shadow: 0 0 0 3px rgba(42, 246, 255, 0.08);
+}
+
+.bank-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.bank-actions button,
+#importBankJsonButton {
+  min-height: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.09);
+  color: #f8fbff;
+  font-weight: 850;
+}
+
+.bank-help {
+  margin-top: 8px;
+  font-size: 0.78rem;
+}
+
+.chip-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 0 10px 12px;
+}
+
+.chip-wrap {
+  display: inline-flex;
+  align-items: stretch;
+  max-width: 100%;
+}
+
+.term-chip,
+.chip-remove {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: rgba(248, 251, 255, 0.92);
+  font-size: 0.78rem;
+  font-weight: 760;
+  line-height: 1.1;
+}
+
+.term-chip {
+  max-width: min(100%, 22rem);
+  min-height: 34px;
+  padding: 8px 10px;
+  border-radius: 999px 0 0 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.term-chip.custom {
+  border-color: rgba(42, 246, 255, 0.28);
+  background: rgba(42, 246, 255, 0.1);
+}
+
+.term-chip.boosted {
+  border-color: rgba(255, 221, 87, 0.44);
+  background: rgba(255, 221, 87, 0.16);
+  color: #fff6c9;
+}
+
+.term-chip.muted {
+  opacity: 0.45;
+  text-decoration: line-through;
+}
+
+.chip-remove {
+  width: 34px;
+  border-left: 0;
+  border-radius: 0 999px 999px 0;
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.backup-card {
+  margin-top: 12px;
+}
+
+#importBankJsonButton {
+  width: calc(100% - 20px);
+  margin: 0 10px 12px;
+}
+
+@media (min-width: 680px) {
+  .bank-card summary,
+  .backup-card summary {
+    grid-template-columns: 1fr auto;
+    align-items: baseline;
+  }
+
+  .bank-actions {
+    grid-template-columns: auto auto 1fr;
+  }
+}
