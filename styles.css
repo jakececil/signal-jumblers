@@ -23,12 +23,12 @@
 }
 
 html {
-  min-height: 100%;
+  min-height: 100vh;
   background: var(--bg);
 }
 
 body {
-  min-height: 100%;
+  min-height: 100vh;
   margin: 0;
   background:
     radial-gradient(circle at 12% 0%, rgba(42, 246, 255, 0.16), transparent 32rem),
@@ -48,6 +48,7 @@ button {
 }
 
 .app-shell {
+  min-height: 100vh;
   width: min(100%, 780px);
   margin: 0 auto;
   padding: max(16px, env(safe-area-inset-top)) 14px calc(98px + env(safe-area-inset-bottom));
@@ -602,4 +603,58 @@ textarea {
   .bank-actions {
     grid-template-columns: auto auto 1fr;
   }
+}
+
+
+.fatal-panel {
+  margin-top: 28px;
+  display: grid;
+  gap: 14px;
+}
+
+.fatal-panel h1 {
+  font-size: clamp(2rem, 10vw, 4rem);
+}
+
+.fatal-panel code,
+.fatal-panel pre {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.28);
+  color: #fff;
+}
+
+.fatal-panel code {
+  padding: 0.08em 0.35em;
+}
+
+.fatal-panel pre {
+  overflow: auto;
+  padding: 12px;
+  white-space: pre-wrap;
+}
+
+.fatal-panel button {
+  min-height: 52px;
+  border-radius: 16px;
+  background: var(--hot);
+  color: #16120a;
+  font-weight: 900;
+}
+
+
+.open-editor-button,
+.close-editor-button {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 12px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  border: 1px solid var(--line);
+  font-weight: 900;
+}
+
+.lazy-bank-note {
+  margin-top: 10px;
 }

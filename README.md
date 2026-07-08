@@ -1,4 +1,4 @@
-# Signal Jumbler V2 — static no-build PWA
+# Signal Jumbler V2.2 — static no-build PWA
 
 A mobile-first local-only prompt mutation engine for highly varied AI-music style blocks.
 
@@ -28,7 +28,7 @@ Then in GitHub:
 5. Open the Pages URL on your phone
 6. Use Add to Home Screen / Install App
 
-## V2 notes
+## V2.2 notes
 
 - Style block is capped at 1000 characters.
 - Lyric grammar/social-function cues no longer enter the style block.
@@ -54,3 +54,14 @@ const CACHE_NAME = 'signal-jumbler-static-v3';
 ```
 
 Then commit/push and reload the installed app.
+
+
+## V2.2 crash-hardening notes
+
+This version bundles the runtime into one root `app.js` instead of relying on module imports from `src/` at page load. That makes GitHub Pages uploads and mobile caching less fragile.
+
+After pushing this version, open your GitHub Pages URL once with `?v=2.2` at the end. Example: `https://yourname.github.io/signal-jumbler/?v=2.2`. This bypasses the old service worker's cache on first reload.
+
+If an old build still appears, clear site data for the page or use the in-app soft-crash button if it appears.
+
+The live editable banks are in the app UI and save to localStorage. The default seed banks are bundled near the top of `app.js`; `src/data/banks.reference.js` is included only as a readable reference copy.
